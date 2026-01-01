@@ -882,13 +882,13 @@ const ContactCard = () => (
     {/* โทรในเวลาทำการ */}
     <div className="rounded-xl border border-neutral-200 dark:border-neutral-800 p-4">
       <h4 className="font-medium mb-2 flex items-center gap-2">
-        <Phone className="w-4 h-4" /> ติดต่อทีมดูแลห้องเปี่ยมสุข (08.30–16.30 น.)
+        <Phone className="w-4 h-4" /> ติดต่อทีมดูแล (08.30–16.30 น.)
       </h4>
       <p className="text-sm text-neutral-600 dark:text-neutral-300">
-        084-495-2072
+        055-593-060 ต่อ 207,303
       </p>
       <a
-        href="tel:0844952072"
+        href="tel:055593060"
         className="mt-3 inline-flex items-center justify-center gap-2 w-full rounded-xl px-4 py-2 bg-green-600 text-white font-medium"
       >
         โทร
@@ -919,7 +919,7 @@ const ContactCard = () => (
         เลือกช่วงเวลาสะดวก ส่งลิงก์เข้าห้องที่ปลอดภัย
       </p>
       <a
-        href="https://forms.gle/x3xS1Z3hRqjVydJ4A"
+        href="https://forms.gle/C24dVrVDodYo5uj66"
         target="_blank"
         rel="noopener"
         className="inline-flex items-center justify-center gap-2 w-full rounded-xl px-4 py-2 bg-blue-600 text-white"
@@ -935,7 +935,7 @@ const ContactCard = () => (
         ส่งคำถาม รูปอาการ หรือไฟล์เอกสาร{" "}
       </p>
       <a
-        href="https://forms.gle/nB4YCYuZFL1zWCdKA"
+        href="https://forms.gle/rwHLpwDv7qsvm2s5A"
         className="inline-flex items-center justify-center gap-2 w-full rounded-xl px-4 py-2 bg-neutral-100 dark:bg-neutral-800"
       >
         <Upload className="w-4 h-4" /> เขียนข้อความ
